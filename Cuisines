@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mount Caramel Italian and Indian Cuisines Hotel</title>
+    </head>
+    <body>
+        <div class="grid container">
+    <!--heading-->
+    <header>
+    <h1>
+        meta charset=utf 8
+        Mount Caramel Italian and Indian Cuisines Hotel
+    </h1>
+    <img src="https://tse3.mm.bing.net/th/id/OIP._60NNPciJ6zyu14yygLPmwHaHD?pid=Api&P=0&h=180" alt="Italian and Indian Cuisines Hotel">
+    <!--navbar-->
+    <nav>
+    <ul>
+        <li><a href="https://www.google.com/">HOME</a></li>
+        <li><a href="https://www.codingal.com/">RESOURCES</a></li>
+        <li><a href="https://www.tcs.com/"> CONTACT US</a></li>
+        <li><a href="https://www.byjus.com/">ABOUT</a></li>
+    </ul>
+    </nav>
+    <!--intro-->
+    <div id="intro">
+    <h2>Welcome to Mount Caramel Italian and Indian Cuisines Hotel</h2>
+    <p>The Mount Caramel Book Italian and Indian Cuisines Hotel is an online hotel booking community where we can book oders of food </div>
+    <!--Main Section-->
+    <div id=" Main Section">
+    <!--content-->
+    <div id="main-section-content">
+
+    <h2>Here are our teachers</h2>
+    <div id="Chefs">
+        <div class ="Chefs Info">
+            <div>
+    
+    <img src="https://tse2.mm.bing.net/th/id/OIP.2_6eG8f4NDpqC3vguiA4DAHaIH?pid=Api&P=0&h=180" alt="Primary Teacher">
+    </div>
+    <div>
+    <h2>Ms.Emily</h2>
+    <p>She cooks italian foods like pizzas,pastas,rittos and so on.she cooks deliciously. </p>
+    </div>
+    </div>
+    <div class="Chefs Info" >
+        <div>
+    <img src="https://tse1.mm.bing.net/th/id/OIP.aqCC_F5qF8hBKhMH4aVdagAAAA?pid=Api&P=0&h=180" alt="Secondary Teacher">
+    </div>
+    <div>
+    <h3>Ms.Caroline</h3>
+    <p>she cooks Indian foods like punjabi thali,south and north indian foods and so on ,it's delicious. </i>
+    </p>
+    </div>
+    </div>
+    </div>
+    </div>
+        <!--content-2-->
+        <div id = "Book Reviews" class="Main Section Content">
+    <h2>food Review</h2>
+    <h3>Pizzas</h3>
+    <p><strong>Amit: </strong> <q> I loved eating this food.A must eat for everyone</q></p>
+    <p><strong>Sekhar: </strong><q>I enjoyed eating this cuisine.</q></p>
+        </div>
+    <!--content-3videos-->
+    <div id ="Videos" class="Main Section Content">
+    
+    <h2>Related Videos</h2>
+    <div>
+    <video>
+        <source
+            src=""
+            type=https://www.youtube.com/watch?v=PclOnDV37-E"video mp4">
+    </video>
+    </div>
+    </div>
+    <!--content-4table-->
+    <div class = "Main Section Content">
+
+    <h2>Opening Timings</h2>
+    <table>
+        <tr>
+            <th>MONDAY</th>
+            <td>10am-9pm</td>
+        </tr>
+        <tr>
+
+
+            <th>TUESDAY</th>
+            <td>10am-9pm</td>
+        </tr>
+        <tr>
+            <th>WEDNESDAY</th>
+            <td>10am-9pm</td>
+        </tr>
+        <tr>
+            <th>THURSDAY</th>
+            <td>10am-9pm</td>
+        </tr>
+        <tr>
+            <th>FRIDAY</th>
+            <td>10am-9pm</td>
+        </tr>
+        <tr>
+            <th>SATURDAY</th>
+            <td>11am-8pm</td>
+        </tr>
+        <tr>
+            <th>SUNDAY</th>
+            <td>CLOSED</td>
+        </tr>
+    </table>
+    </div>
+    </div>
+        
+
+        <footer>
+            <!--Contact Info-->
+            <p><span> us:</span> Ms.Caroline</p>
+            <p><span> no:</span> +1124533</p>
+            <address>36th Main, Palm Street, Delhi-36035</address>
+        </footer>
+        <button>Enquiry</button>
+    </div>
+        
+            </body>
+
+            <html>
